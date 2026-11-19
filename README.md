@@ -44,3 +44,4 @@ Each disclosure contains CVE information, severity ratings (CVSS), affected prod
 | 2026-06-10 | CVE-2026-11596 | [ConnectWise ScreenConnect™ 26.2 Security Fix](CVE-2026-11596/) 
 | 2026-09-08 | CVE-2026-84869 | [ConnectWise ScreenConnect™ 26.6 Security Fix](CVE-2026-84869/) 
 | 2026-11-12 | CVE-2026-127063 | [Third-Party RMM+ Extension for ScreenConnect Security Advisory](CVE-2026-127063/) 
+| 2026-11-19 | CVE-2026-131610 | [ConnectWise Automate 2026.11 Security Fix](CVE-2026-131610/) 
